@@ -5,7 +5,7 @@ export default {
   crash: 'A technical problem occurred. If the game behaves strangely, reload the page.',
   meta: {
     title: 'The Dark Chronicles — RetroAvia',
-    description: 'Cross eight corrupted digital dimensions, collect the crystals, defeat the Supreme Entity and unlock real RetroAvia discount codes.',
+    description: 'Cross eight corrupted digital dimensions, collect the crystals, defeat four bosses and climb the weekly RetroAvia community leaderboard.',
     canvasMenu: 'Animated title scene',
     canvasPlay: 'Game area: {name}'
   },
@@ -41,7 +41,7 @@ export default {
   },
   title: {
     presents: 'RetroAvia presents',
-    tagline: 'Eight dimensions. One entity to stop. Real discounts to unlock.',
+    tagline: '8 dimensions. 4 bosses. Community perks to unlock.',
     press: 'Press any key',
     tap: 'Tap to start'
   },
@@ -207,21 +207,21 @@ export default {
     step1: 'Unlock the code by completing the dimension.',
     step2a: 'Send it to',
     step2b: '(or use the envelope button above).',
-    step3: "We'll confirm the discount on your next order.",
+    step3: "We'll apply the community perk to your custom project.",
     keep: 'Your codes stay here for good, even if you reset your progress.',
     none: 'No codes yet: the first one is waiting at the end of dimension 4.',
-    lab: 'Customize in the Configurator — RetroAvia Lab',
+    lab: '2D Sandbox — RetroAvia Lab',
     instagram: 'Or message us on Instagram — {handle}'
   },
   reward: {
     titleNew: 'REWARD UNLOCKED!',
     titleAgain: 'YOUR CODE',
     sameCode: 'You had already unlocked this reward: the code stays the same, it is personal and can be used once.',
-    line: '✨ {discount} off orders over {minimum} ✨',
-    send: 'Send the code to redeem it',
+    line: '✨ {discount} community perk over {minimum} ✨',
+    send: 'Send the code by email',
     gmail: 'Open in Gmail',
     copyAddress: 'Copy address',
-    howTo: "The code is applied by hand: send it to {email} and we'll confirm the discount on your next order. You can always find it in the menu, on the Rewards page.",
+    howTo: "This code rewards community players: send it to {email} when messaging us about a custom build. You can always find it in the menu, on the Rewards page.",
     instagram: 'Or message us on Instagram — {handle}',
     retry: 'Try again now',
     generating: 'Generating the code…',
@@ -236,9 +236,9 @@ export default {
     final: 'I completed The Dark Chronicles and unlocked this discount code:',
     level: 'I cleared Dimension {level} of The Dark Chronicles and unlocked this discount code:',
     code: 'CODE',
-    discount: 'Discount: {discount} off orders over {minimum}',
+    discount: 'Community perk: {discount} over {minimum}',
     explorer: 'Explorer: {name}',
-    closing: "I'd like to use it on my next order. Thank you!"
+    closing: "I'd love to apply it to my next custom creation. Thank you!"
   },
   settings: {
     language: 'Language',
@@ -330,7 +330,7 @@ export default {
       'Jump on enemies\' heads to take them out, or hit them with the blade. Armored ones block hits from the front.',
       'Checkpoints save your attempt: if you fall, you start again from there with full energy.',
       'Between levels there is a riddle (keys 1-4): the right answer earns points, the wrong one takes some away, but it never blocks the game.',
-      'Complete dimensions 4 and 8 to unlock real discount codes for our store.'
+      'Complete dimensions 4 and 8 to unlock community reward codes for RetroAvia.'
     ]
   },
   hint: {

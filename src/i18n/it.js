@@ -6,7 +6,7 @@ export default {
   crash: 'Si è verificato un problema tecnico. Se il gioco si comporta in modo strano, ricarica la pagina.',
   meta: {
     title: 'The Dark Chronicles — RetroAvia',
-    description: "Attraversa otto dimensioni digitali corrotte, raccogli i cristalli, sconfiggi l'Entità Suprema e sblocca codici sconto reali per RetroAvia.",
+    description: "Attraversa otto dimensioni digitali corrotte, raccogli i cristalli, sconfiggi l'Entità Suprema e scala la classifica settimanale di RetroAvia.",
     canvasMenu: 'Scena animata del titolo',
     canvasPlay: 'Area di gioco: {name}'
   },
@@ -42,7 +42,7 @@ export default {
   },
   title: {
     presents: 'RetroAvia presenta',
-    tagline: "8 dimensioni. Un'entità da fermare. Sconti veri da sbloccare.",
+    tagline: "8 dimensioni. 4 boss. Premi community da sbloccare.",
     press: 'Premi un tasto',
     tap: 'Tocca per iniziare'
   },
@@ -208,21 +208,21 @@ export default {
     step1: 'Sblocca il codice completando la dimensione.',
     step2a: 'Mandalo a',
     step2b: '(o usa il pulsante busta qui sopra).',
-    step3: 'Ti confermiamo lo sconto sul tuo prossimo ordine.',
+    step3: 'Applichiamo il bonus dedicato alla community sul tuo progetto.',
     keep: 'I codici restano qui per sempre, anche se azzeri i progressi.',
     none: 'Ancora nessun codice: il primo ti aspetta alla fine della dimensione 4.',
-    lab: 'Personalizza nel Configuratore — RetroAvia Lab',
+    lab: 'Sandbox 2D — RetroAvia Lab',
     instagram: 'Oppure scrivici su Instagram — {handle}'
   },
   reward: {
     titleNew: 'RICOMPENSA SBLOCCATA!',
     titleAgain: 'IL TUO CODICE',
     sameCode: 'Avevi già sbloccato questa ricompensa: il codice resta lo stesso, è personale e vale una sola volta.',
-    line: '✨ Sconto {discount} su ordini sopra {minimum} ✨',
-    send: 'Invia il codice per riscuoterlo',
+    line: '✨ Bonus {discount} per creazioni sopra {minimum} ✨',
+    send: 'Invia il codice via email',
     gmail: 'Apri in Gmail',
     copyAddress: 'Copia indirizzo',
-    howTo: 'Il codice viene applicato manualmente: mandacelo a {email} e ti confermiamo lo sconto sul prossimo ordine. Lo ritrovi sempre nel menu, nella pagina Premi.',
+    howTo: 'Il codice premia i giocatori della community: mandacelo a {email} quando ci contatti per una creazione. Lo ritrovi sempre nel menu, nella pagina Premi.',
     instagram: 'Oppure scrivici su Instagram — {handle}',
     retry: 'Riprova ora',
     generating: 'Generazione del codice…',
@@ -237,9 +237,9 @@ export default {
     final: 'Ho completato The Dark Chronicles e ho sbloccato questo codice sconto:',
     level: 'Ho superato la Dimensione {level} di The Dark Chronicles e ho sbloccato questo codice sconto:',
     code: 'CODICE',
-    discount: 'Sconto: {discount} su ordini sopra {minimum}',
+    discount: 'Bonus: {discount} sopra {minimum}',
     explorer: 'Esploratore: {name}',
-    closing: 'Vorrei usarlo per il mio prossimo ordine. Grazie!'
+    closing: 'Mi piacerebbe usarlo per la mia prossima creazione personalizzata. Grazie!'
   },
   settings: {
     language: 'Lingua',
@@ -331,7 +331,7 @@ export default {
       'Salta sulla testa dei nemici per eliminarli, o colpiscili con la lama. I corazzati parano i colpi di fronte.',
       "I checkpoint salvano il tentativo: se cadi riparti da lì con l'energia piena.",
       "Tra un livello e l'altro c'è un enigma (tasti 1-4): la risposta giusta vale punti, quella sbagliata ne toglie, ma non blocca mai la partita.",
-      'Completa le dimensioni 4 e 8 per sbloccare i codici sconto veri del nostro store.'
+      'Completa le dimensioni 4 e 8 per sbloccare i codici premio della community RetroAvia.'
     ]
   },
   hint: {
