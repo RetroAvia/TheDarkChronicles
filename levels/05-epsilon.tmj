@@ -1,0 +1,1306 @@
+{
+ "compressionlevel": -1,
+ "height": 80,
+ "width": 467,
+ "infinite": false,
+ "orientation": "orthogonal",
+ "renderorder": "right-down",
+ "tiledversion": "1.11.2",
+ "version": "1.10",
+ "type": "map",
+ "tilewidth": 16,
+ "tileheight": 16,
+ "nextlayerid": 5,
+ "nextobjectid": 86,
+ "class": "livello",
+ "properties": [
+  {
+   "name": "id",
+   "type": "int",
+   "value": 5
+  },
+  {
+   "name": "chiave",
+   "type": "string",
+   "value": "epsilon"
+  },
+  {
+   "name": "nome",
+   "type": "string",
+   "value": "Dimensione Epsilon"
+  },
+  {
+   "name": "sottotitolo",
+   "type": "string",
+   "value": "La Cascata Digitale"
+  },
+  {
+   "name": "sblocca",
+   "type": "string",
+   "value": "",
+   "propertytype": "abilita"
+  },
+  {
+   "name": "par",
+   "type": "float",
+   "value": 48
+  },
+  {
+   "name": "nomeEn",
+   "type": "string",
+   "value": "Dimension Epsilon"
+  },
+  {
+   "name": "sottotitoloEn",
+   "type": "string",
+   "value": "The Digital Cascade"
+  }
+ ],
+ "tilesets": [],
+ "layers": [
+  {
+   "id": 1,
+   "name": "Terreno",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": [
+    {
+     "id": 1,
+     "name": "",
+     "type": "blocco",
+     "x": 0,
+     "y": 520,
+     "width": 64,
+     "height": 760,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 2,
+     "name": "",
+     "type": "blocco",
+     "x": 64,
+     "y": 900,
+     "width": 636,
+     "height": 380,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 8,
+     "name": "",
+     "type": "nastro",
+     "x": 760,
+     "y": 880,
+     "width": 300,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 160
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "name": "",
+     "type": "nastro",
+     "x": 1160,
+     "y": 860,
+     "width": 260,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 160
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "name": "",
+     "type": "blocco",
+     "x": 1500,
+     "y": 840,
+     "width": 400,
+     "height": 440,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 18,
+     "name": "",
+     "type": "nastro",
+     "x": 1900,
+     "y": 840,
+     "width": 240,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": -140
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "name": "",
+     "type": "blocco",
+     "x": 2140,
+     "y": 840,
+     "width": 260,
+     "height": 440,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 23,
+     "name": "",
+     "type": "blocco",
+     "x": 2570,
+     "y": 840,
+     "width": 150,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 26,
+     "name": "",
+     "type": "blocco",
+     "x": 2870,
+     "y": 820,
+     "width": 150,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 30,
+     "name": "",
+     "type": "blocco",
+     "x": 3180,
+     "y": 800,
+     "width": 520,
+     "height": 480,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 35,
+     "name": "",
+     "type": "blocco",
+     "x": 3060,
+     "y": 1060,
+     "width": 90,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 39,
+     "name": "",
+     "type": "nastro",
+     "x": 3800,
+     "y": 780,
+     "width": 220,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 180
+      }
+     ]
+    },
+    {
+     "id": 40,
+     "name": "",
+     "type": "nastro",
+     "x": 4120,
+     "y": 740,
+     "width": 220,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": -180
+      }
+     ]
+    },
+    {
+     "id": 41,
+     "name": "",
+     "type": "nastro",
+     "x": 4440,
+     "y": 700,
+     "width": 220,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 180
+      }
+     ]
+    },
+    {
+     "id": 46,
+     "name": "",
+     "type": "blocco",
+     "x": 4760,
+     "y": 680,
+     "width": 440,
+     "height": 600,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 52,
+     "name": "",
+     "type": "blocco",
+     "x": 5090,
+     "y": 540,
+     "width": 90,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 53,
+     "name": "",
+     "type": "blocco",
+     "x": 5200,
+     "y": 380,
+     "width": 60,
+     "height": 900,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 54,
+     "name": "",
+     "type": "blocco",
+     "x": 5300,
+     "y": 380,
+     "width": 300,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 60,
+     "name": "",
+     "type": "blocco",
+     "x": 5600,
+     "y": 700,
+     "width": 40,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 61,
+     "name": "",
+     "type": "blocco",
+     "x": 5760,
+     "y": 560,
+     "width": 40,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 63,
+     "name": "",
+     "type": "blocco",
+     "x": 5200,
+     "y": 1000,
+     "width": 440,
+     "height": 280,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 64,
+     "name": "",
+     "type": "blocco",
+     "x": 5740,
+     "y": 900,
+     "width": 460,
+     "height": 380,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 70,
+     "name": "",
+     "type": "nastro",
+     "x": 6260,
+     "y": 880,
+     "width": 200,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 200
+      }
+     ]
+    },
+    {
+     "id": 71,
+     "name": "",
+     "type": "mobile",
+     "x": 6560,
+     "y": 840,
+     "width": 130,
+     "height": 24,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "ampiezza",
+       "type": "int",
+       "value": 70
+      }
+     ]
+    },
+    {
+     "id": 75,
+     "name": "",
+     "type": "blocco",
+     "x": 6860,
+     "y": 800,
+     "width": 540,
+     "height": 480,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 77,
+     "name": "",
+     "type": "blocco",
+     "x": 7000,
+     "y": 560,
+     "width": 120,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 79,
+     "name": "",
+     "type": "molla",
+     "x": 6960,
+     "y": 784,
+     "width": 44,
+     "height": 16,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 85,
+     "name": "",
+     "type": "blocco",
+     "x": 7400,
+     "y": 400,
+     "width": 64,
+     "height": 880,
+     "rotation": 0,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Oggetti",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": [
+    {
+     "id": 3,
+     "name": "",
+     "type": "inizio",
+     "x": 200,
+     "y": 900,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true
+    },
+    {
+     "id": 4,
+     "name": "",
+     "type": "cristallo",
+     "x": 300,
+     "y": 840,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 5,
+     "name": "",
+     "type": "cristallo",
+     "x": 350,
+     "y": 840,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 6,
+     "name": "",
+     "type": "cristallo",
+     "x": 400,
+     "y": 840,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 7,
+     "name": "",
+     "type": "cartello",
+     "x": 560,
+     "y": 900,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "wave"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "FLUSSI DI DATI\nI nastri ti trasportano:\nsfruttali o resisti"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "FLUSSI DI DATI\nI nastri ti trasportano:\nsfruttali o resisti"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "DATA STREAMS\nThe belts carry you:\nride them or push back"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "name": "",
+     "type": "cristallo",
+     "x": 800,
+     "y": 820,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 10,
+     "name": "",
+     "type": "cristallo",
+     "x": 890,
+     "y": 820,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 11,
+     "name": "",
+     "type": "cristallo",
+     "x": 980,
+     "y": 820,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 15,
+     "name": "",
+     "type": "cristallo",
+     "x": 1540,
+     "y": 780,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 16,
+     "name": "",
+     "type": "cristallo",
+     "x": 1600,
+     "y": 780,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 17,
+     "name": "",
+     "type": "cristallo",
+     "x": 1660,
+     "y": 780,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 20,
+     "name": "",
+     "type": "checkpoint",
+     "x": 2180,
+     "y": 780,
+     "width": 28,
+     "height": 60,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 21,
+     "name": "",
+     "type": "cartello",
+     "x": 2300,
+     "y": 840,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "drop"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "CASCATE\nTi spingono giù:\nattraversale con lo scatto"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "CASCATE\nTi spingono giù:\nattraversale con lo scatto"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "WATERFALLS\nThey push you down:\ncross them with a dash"
+      }
+     ]
+    },
+    {
+     "id": 24,
+     "name": "",
+     "type": "cristallo",
+     "x": 2480,
+     "y": 760,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 27,
+     "name": "",
+     "type": "cristallo",
+     "x": 2780,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 31,
+     "name": "",
+     "type": "cristallo",
+     "x": 3220,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 32,
+     "name": "",
+     "type": "cristallo",
+     "x": 3290,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 33,
+     "name": "",
+     "type": "cristallo",
+     "x": 3360,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 34,
+     "name": "",
+     "type": "cristallo",
+     "x": 3430,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 36,
+     "name": "",
+     "type": "gettone",
+     "x": 3094,
+     "y": 1016,
+     "width": 22,
+     "height": 22,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 42,
+     "name": "",
+     "type": "cristallo",
+     "x": 3840,
+     "y": 720,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 43,
+     "name": "",
+     "type": "cristallo",
+     "x": 4160,
+     "y": 680,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 44,
+     "name": "",
+     "type": "cristallo",
+     "x": 4480,
+     "y": 640,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 47,
+     "name": "",
+     "type": "checkpoint",
+     "x": 4800,
+     "y": 620,
+     "width": 28,
+     "height": 60,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 48,
+     "name": "",
+     "type": "cristallo",
+     "x": 4860,
+     "y": 620,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 49,
+     "name": "",
+     "type": "cristallo",
+     "x": 4920,
+     "y": 620,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 50,
+     "name": "",
+     "type": "cristallo",
+     "x": 4980,
+     "y": 620,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 55,
+     "name": "",
+     "type": "cristallo",
+     "x": 5340,
+     "y": 320,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 56,
+     "name": "",
+     "type": "cristallo",
+     "x": 5410,
+     "y": 320,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 57,
+     "name": "",
+     "type": "cristallo",
+     "x": 5480,
+     "y": 320,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 58,
+     "name": "",
+     "type": "cristallo",
+     "x": 5550,
+     "y": 320,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 62,
+     "name": "",
+     "type": "gettone",
+     "x": 5770,
+     "y": 516,
+     "width": 22,
+     "height": 22,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 65,
+     "name": "",
+     "type": "cristallo",
+     "x": 5320,
+     "y": 940,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 66,
+     "name": "",
+     "type": "cristallo",
+     "x": 5390,
+     "y": 940,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 67,
+     "name": "",
+     "type": "cristallo",
+     "x": 5460,
+     "y": 940,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 68,
+     "name": "",
+     "type": "cristallo",
+     "x": 5530,
+     "y": 940,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 72,
+     "name": "",
+     "type": "cristallo",
+     "x": 6300,
+     "y": 820,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 73,
+     "name": "",
+     "type": "cristallo",
+     "x": 6380,
+     "y": 820,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 74,
+     "name": "",
+     "type": "cristallo",
+     "x": 6610,
+     "y": 780,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 76,
+     "name": "",
+     "type": "checkpoint",
+     "x": 6880,
+     "y": 740,
+     "width": 28,
+     "height": 60,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 78,
+     "name": "",
+     "type": "gettone",
+     "x": 7040,
+     "y": 516,
+     "width": 22,
+     "height": 22,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 80,
+     "name": "",
+     "type": "cristallo",
+     "x": 7080,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 81,
+     "name": "",
+     "type": "cristallo",
+     "x": 7140,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 82,
+     "name": "",
+     "type": "cristallo",
+     "x": 7200,
+     "y": 740,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 84,
+     "name": "",
+     "type": "portale",
+     "x": 7300,
+     "y": 730,
+     "width": 40,
+     "height": 70,
+     "rotation": 0,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Nemici e pericoli",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": [
+    {
+     "id": 13,
+     "name": "",
+     "type": "nemico",
+     "x": 1320,
+     "y": 834,
+     "width": 28,
+     "height": 26,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "tipo",
+       "type": "string",
+       "propertytype": "tipoNemico",
+       "value": "saltatore"
+      },
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 60
+      }
+     ]
+    },
+    {
+     "id": 28,
+     "name": "",
+     "type": "nemico",
+     "x": 2800,
+     "y": 560,
+     "width": 26,
+     "height": 26,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "tipo",
+       "type": "string",
+       "propertytype": "tipoNemico",
+       "value": "bombardiere"
+      },
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 140
+      },
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 55
+      }
+     ]
+    },
+    {
+     "id": 38,
+     "name": "",
+     "type": "nemico",
+     "x": 3460,
+     "y": 774,
+     "width": 28,
+     "height": 26,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "tipo",
+       "type": "string",
+       "propertytype": "tipoNemico",
+       "value": "saltatore"
+      },
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 120
+      }
+     ]
+    },
+    {
+     "id": 45,
+     "name": "",
+     "type": "nemico",
+     "x": 4250,
+     "y": 600,
+     "width": 26,
+     "height": 26,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "tipo",
+       "type": "string",
+       "propertytype": "tipoNemico",
+       "value": "volante"
+      },
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 120
+      },
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 60
+      }
+     ]
+    },
+    {
+     "id": 51,
+     "name": "",
+     "type": "nemico",
+     "x": 5080,
+     "y": 654,
+     "width": 28,
+     "height": 26,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "tipo",
+       "type": "string",
+       "propertytype": "tipoNemico",
+       "value": "saltatore"
+      }
+     ]
+    },
+    {
+     "id": 69,
+     "name": "",
+     "type": "nemico",
+     "x": 5900,
+     "y": 640,
+     "width": 26,
+     "height": 26,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "tipo",
+       "type": "string",
+       "propertytype": "tipoNemico",
+       "value": "bombardiere"
+      },
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 120
+      },
+      {
+       "name": "velocita",
+       "type": "int",
+       "value": 60
+      }
+     ]
+    },
+    {
+     "id": 83,
+     "name": "",
+     "type": "nemico",
+     "x": 7200,
+     "y": 774,
+     "width": 28,
+     "height": 26,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "tipo",
+       "type": "string",
+       "propertytype": "tipoNemico",
+       "value": "saltatore"
+      },
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Zone",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": [
+    {
+     "id": 22,
+     "name": "",
+     "type": "vento",
+     "x": 2440,
+     "y": 0,
+     "width": 110,
+     "height": 1280,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "spintaY",
+       "type": "float",
+       "value": 2400
+      },
+      {
+       "name": "limite",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "id": 25,
+     "name": "",
+     "type": "vento",
+     "x": 2740,
+     "y": 0,
+     "width": 110,
+     "height": 1280,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "spintaY",
+       "type": "float",
+       "value": 2400
+      },
+      {
+       "name": "limite",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "id": 29,
+     "name": "",
+     "type": "vento",
+     "x": 3040,
+     "y": 0,
+     "width": 120,
+     "height": 1280,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "spintaY",
+       "type": "float",
+       "value": 2400
+      },
+      {
+       "name": "limite",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "id": 37,
+     "name": "",
+     "type": "vento",
+     "x": 3150,
+     "y": 820,
+     "width": 30,
+     "height": 330,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "limite",
+       "type": "int",
+       "value": -420
+      }
+     ]
+    },
+    {
+     "id": 59,
+     "name": "",
+     "type": "vento",
+     "x": 5640,
+     "y": 380,
+     "width": 100,
+     "height": 900,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "spintaY",
+       "type": "float",
+       "value": 2400
+      },
+      {
+       "name": "limite",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

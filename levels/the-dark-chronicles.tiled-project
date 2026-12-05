@@ -1,0 +1,599 @@
+{
+    "automappingRulesFile": "",
+    "commands": [],
+    "compatibilityVersion": 1100,
+    "extensionsPath": "extensions",
+    "folders": [
+        "."
+    ],
+    "properties": [],
+    "propertyTypes": [
+        {
+            "id": 1,
+            "name": "asse",
+            "type": "enum",
+            "storageType": "string",
+            "values": [
+                "x",
+                "y"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 2,
+            "name": "gruppo",
+            "type": "enum",
+            "storageType": "string",
+            "values": [
+                "A",
+                "B"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 3,
+            "name": "tipoNemico",
+            "type": "enum",
+            "storageType": "string",
+            "values": [
+                "strisciante",
+                "cacciatore",
+                "volante",
+                "torretta",
+                "corazzato",
+                "saltatore",
+                "bombardiere"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 4,
+            "name": "tipoPericolo",
+            "type": "enum",
+            "storageType": "string",
+            "values": [
+                "spine",
+                "laser",
+                "geyser",
+                "fulmine"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 5,
+            "name": "tipoBoss",
+            "type": "enum",
+            "storageType": "string",
+            "values": [
+                "venti",
+                "custode",
+                "tessitore",
+                "entita"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 6,
+            "name": "abilita",
+            "type": "enum",
+            "storageType": "string",
+            "values": [
+                "",
+                "doppioSalto",
+                "scatto",
+                "schianto"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 7,
+            "name": "icona",
+            "type": "enum",
+            "storageType": "string",
+            "values": [
+                "move",
+                "jump",
+                "doubleJump",
+                "dash",
+                "shoot",
+                "blade",
+                "crystal",
+                "portal",
+                "wall",
+                "pound",
+                "token",
+                "star",
+                "question"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 8,
+            "name": "blocco",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff6f86b8",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 9,
+            "name": "crollo",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffc0703c",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 10,
+            "name": "mobile",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff3cc0b4",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "asse",
+                    "type": "string",
+                    "propertyType": "asse",
+                    "value": "x"
+                },
+                {
+                    "name": "ampiezza",
+                    "type": "int",
+                    "value": 60
+                },
+                {
+                    "name": "velocita",
+                    "type": "float",
+                    "value": 1
+                },
+                {
+                    "name": "fase",
+                    "type": "float",
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "name": "molla",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffffd23f",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 12,
+            "name": "fragile",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffc9a86a",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 13,
+            "name": "sporgenza",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff9aa6c8",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 14,
+            "name": "alterno",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffff6bd6",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "gruppo",
+                    "type": "string",
+                    "propertyType": "gruppo",
+                    "value": "A"
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "name": "nastro",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff28c8ff",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "velocita",
+                    "type": "int",
+                    "value": 120
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "name": "pressa",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff8a6a48",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "corsa",
+                    "type": "int",
+                    "value": 160
+                },
+                {
+                    "name": "attesa",
+                    "type": "float",
+                    "value": 1.4
+                },
+                {
+                    "name": "fase",
+                    "type": "float",
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "id": 17,
+            "name": "inizio",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffffffff",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 18,
+            "name": "checkpoint",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff00d4ff",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 19,
+            "name": "portale",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffb478ff",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 20,
+            "name": "stanza",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff404040",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 21,
+            "name": "arena",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffff2d4a",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 22,
+            "name": "ingressoArena",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffff8a98",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 23,
+            "name": "soglia",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff8b5cf6",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 24,
+            "name": "cristallo",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff5ee8ff",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 25,
+            "name": "gettone",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffffd23f",
+            "drawFill": true,
+            "members": []
+        },
+        {
+            "id": 26,
+            "name": "nemico",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffff4b4b",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "tipo",
+                    "type": "string",
+                    "propertyType": "tipoNemico",
+                    "value": "strisciante"
+                },
+                {
+                    "name": "verso",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "raggio",
+                    "type": "int",
+                    "value": 80
+                },
+                {
+                    "name": "velocita",
+                    "type": "int",
+                    "value": 70
+                },
+                {
+                    "name": "cadenza",
+                    "type": "float",
+                    "value": 2.2
+                }
+            ]
+        },
+        {
+            "id": 27,
+            "name": "boss",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffff0040",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "tipo",
+                    "type": "string",
+                    "propertyType": "tipoBoss",
+                    "value": "custode"
+                },
+                {
+                    "name": "vita",
+                    "type": "int",
+                    "value": 6
+                },
+                {
+                    "name": "nome",
+                    "type": "string",
+                    "value": ""
+                }
+            ]
+        },
+        {
+            "id": 28,
+            "name": "pericolo",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffff8a00",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "tipo",
+                    "type": "string",
+                    "propertyType": "tipoPericolo",
+                    "value": "spine"
+                },
+                {
+                    "name": "ciclo",
+                    "type": "float",
+                    "value": 2.4
+                },
+                {
+                    "name": "attivo",
+                    "type": "float",
+                    "value": 0.45
+                },
+                {
+                    "name": "fase",
+                    "type": "float",
+                    "value": 0
+                },
+                {
+                    "name": "insegue",
+                    "type": "bool",
+                    "value": false
+                }
+            ]
+        },
+        {
+            "id": 29,
+            "name": "vento",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ff9dffcf",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "spintaX",
+                    "type": "float",
+                    "value": 0
+                },
+                {
+                    "name": "spintaY",
+                    "type": "float",
+                    "value": -3400
+                },
+                {
+                    "name": "limite",
+                    "type": "int",
+                    "value": -380
+                }
+            ]
+        },
+        {
+            "id": 30,
+            "name": "teletrasporto",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffc15cff",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "verso",
+                    "type": "object",
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "id": 31,
+            "name": "cartello",
+            "type": "class",
+            "useAs": [
+                "object"
+            ],
+            "color": "#ffe8f0ff",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "icona",
+                    "type": "string",
+                    "propertyType": "icona",
+                    "value": "question"
+                },
+                {
+                    "name": "testo",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "testoTouch",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "testoEn",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "testoTouchEn",
+                    "type": "string",
+                    "value": ""
+                }
+            ]
+        },
+        {
+            "id": 32,
+            "name": "livello",
+            "type": "class",
+            "useAs": [
+                "map"
+            ],
+            "color": "#ff404040",
+            "drawFill": true,
+            "members": [
+                {
+                    "name": "id",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "chiave",
+                    "type": "string",
+                    "value": "alpha"
+                },
+                {
+                    "name": "nome",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "sottotitolo",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "nomeEn",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "sottotitoloEn",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "sblocca",
+                    "type": "string",
+                    "propertyType": "abilita",
+                    "value": ""
+                },
+                {
+                    "name": "par",
+                    "type": "float",
+                    "value": 90
+                }
+            ]
+        }
+    ]
+}

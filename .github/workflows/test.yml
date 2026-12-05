@@ -1,0 +1,80 @@
+# Automatic tests on GitHub: at every push and every pull request.
+#  1. "Gioco (Node)": npm test, the checks of the game code (levels,
+#     physics, rewards, leaderboard, languages, art, audio, screens).
+#  2. "Browser": the end-to-end tests (e2e/) in Chrome, Firefox, Safari
+#     (WebKit) and on two emulated phones, Android and iPhone.
+# If something fails, the report with screenshots and video is attached to
+# the run (Actions → the run → Artifacts).
+# No secret is needed: the server functions are simulated in the tests.
+
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    name: Gioco (Node)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: La build di produzione si compila
+        run: npm run build
+
+  e2e:
+    name: Browser (${{ matrix.project }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - project: chrome
+            browser: chromium
+          - project: firefox
+            browser: firefox
+          - project: safari
+            browser: webkit
+          - project: android
+            browser: chromium
+          - project: iphone
+            browser: webkit
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Playwright
+        run: |
+          npm install --no-save @playwright/test@1.56.1
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Test end-to-end
+        run: npx playwright test --project=${{ matrix.project }}
+      - name: Rapporto (solo se qualcosa non va)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapporto-${{ matrix.project }}
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7

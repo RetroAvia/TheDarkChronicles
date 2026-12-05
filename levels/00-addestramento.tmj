@@ -1,0 +1,846 @@
+{
+ "compressionlevel": -1,
+ "height": 64,
+ "width": 273,
+ "infinite": false,
+ "orientation": "orthogonal",
+ "renderorder": "right-down",
+ "tiledversion": "1.11.2",
+ "version": "1.10",
+ "type": "map",
+ "tilewidth": 16,
+ "tileheight": 16,
+ "nextlayerid": 5,
+ "nextobjectid": 39,
+ "class": "livello",
+ "properties": [
+  {
+   "name": "id",
+   "type": "int",
+   "value": 0
+  },
+  {
+   "name": "chiave",
+   "type": "string",
+   "value": "alpha"
+  },
+  {
+   "name": "nome",
+   "type": "string",
+   "value": "Addestramento"
+  },
+  {
+   "name": "sottotitolo",
+   "type": "string",
+   "value": "Impara le basi"
+  },
+  {
+   "name": "sblocca",
+   "type": "string",
+   "value": "",
+   "propertytype": "abilita"
+  },
+  {
+   "name": "par",
+   "type": "float",
+   "value": 60
+  },
+  {
+   "name": "nomeEn",
+   "type": "string",
+   "value": "Training"
+  },
+  {
+   "name": "sottotitoloEn",
+   "type": "string",
+   "value": "Learn the basics"
+  }
+ ],
+ "tilesets": [],
+ "layers": [
+  {
+   "id": 1,
+   "name": "Terreno",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": [
+    {
+     "id": 1,
+     "name": "",
+     "type": "blocco",
+     "x": 0,
+     "y": 300,
+     "width": 64,
+     "height": 724,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 2,
+     "name": "",
+     "type": "blocco",
+     "x": 64,
+     "y": 800,
+     "width": 456,
+     "height": 224,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 5,
+     "name": "",
+     "type": "blocco",
+     "x": 440,
+     "y": 740,
+     "width": 80,
+     "height": 60,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 7,
+     "name": "",
+     "type": "blocco",
+     "x": 520,
+     "y": 800,
+     "width": 380,
+     "height": 224,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 8,
+     "name": "",
+     "type": "blocco",
+     "x": 700,
+     "y": 710,
+     "width": 200,
+     "height": 90,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 10,
+     "name": "",
+     "type": "blocco",
+     "x": 900,
+     "y": 800,
+     "width": 280,
+     "height": 224,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 11,
+     "name": "",
+     "type": "blocco",
+     "x": 1080,
+     "y": 480,
+     "width": 40,
+     "height": 250,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 12,
+     "name": "",
+     "type": "blocco",
+     "x": 1180,
+     "y": 420,
+     "width": 80,
+     "height": 604,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 16,
+     "name": "",
+     "type": "blocco",
+     "x": 1260,
+     "y": 420,
+     "width": 340,
+     "height": 604,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 18,
+     "name": "",
+     "type": "blocco",
+     "x": 1750,
+     "y": 270,
+     "width": 350,
+     "height": 754,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 20,
+     "name": "",
+     "type": "blocco",
+     "x": 2340,
+     "y": 270,
+     "width": 460,
+     "height": 754,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 22,
+     "name": "",
+     "type": "fragile",
+     "x": 2800,
+     "y": 270,
+     "width": 100,
+     "height": 32,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 23,
+     "name": "",
+     "type": "blocco",
+     "x": 2900,
+     "y": -400,
+     "width": 60,
+     "height": 670,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 24,
+     "name": "",
+     "type": "blocco",
+     "x": 2800,
+     "y": 560,
+     "width": 700,
+     "height": 464,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 29,
+     "name": "",
+     "type": "blocco",
+     "x": 3500,
+     "y": 560,
+     "width": 800,
+     "height": 464,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 34,
+     "name": "",
+     "type": "blocco",
+     "x": 4000,
+     "y": 400,
+     "width": 100,
+     "height": 24,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 38,
+     "name": "",
+     "type": "blocco",
+     "x": 4300,
+     "y": 200,
+     "width": 64,
+     "height": 824,
+     "rotation": 0,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Oggetti",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": [
+    {
+     "id": 3,
+     "name": "",
+     "type": "inizio",
+     "x": 160,
+     "y": 800,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true
+    },
+    {
+     "id": 4,
+     "name": "",
+     "type": "cartello",
+     "x": 300,
+     "y": 800,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "move"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "MUOVITI\n{left} {right} per muoverti"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "MUOVITI\nFrecce in basso a sinistra"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "MOVE\n{left} {right} to move"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "MOVE\nArrows bottom left"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "name": "",
+     "type": "cartello",
+     "x": 560,
+     "y": 800,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "jump"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "SALTA\n{jump} per saltare"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "SALTA\nPulsante in basso a destra"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "JUMP\n{jump} to jump"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "JUMP\nButton bottom right"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "name": "",
+     "type": "cartello",
+     "x": 960,
+     "y": 800,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "wall"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "SALTO DAL MURO\nSalta contro la parete,\npoi salta ancora"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "SALTO DAL MURO\nContro la parete\ntocca di nuovo SALTA"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "WALL JUMP\nJump against the wall,\nthen jump again"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "WALL JUMP\nAgainst the wall\ntap JUMP again"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "name": "",
+     "type": "cristallo",
+     "x": 1130,
+     "y": 700,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 14,
+     "name": "",
+     "type": "cristallo",
+     "x": 1130,
+     "y": 610,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 15,
+     "name": "",
+     "type": "cristallo",
+     "x": 1130,
+     "y": 520,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 17,
+     "name": "",
+     "type": "cartello",
+     "x": 1380,
+     "y": 420,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "doubleJump"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "DOPPIO SALTO\nSalta di nuovo in aria!"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "DOPPIO SALTO\nTocca di nuovo in aria!"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "DOUBLE JUMP\nJump again in mid-air!"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "DOUBLE JUMP\nTap again in mid-air!"
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "name": "",
+     "type": "cartello",
+     "x": 1900,
+     "y": 270,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "dash"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "SCATTO\n{dash} per uno scatto"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "SCATTO\nUno per ogni salto"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "DASH\n{dash} to dash"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "DASH\nOne for every jump"
+      }
+     ]
+    },
+    {
+     "id": 21,
+     "name": "",
+     "type": "cartello",
+     "x": 2460,
+     "y": 270,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "pound"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "SCHIANTO\nIn aria premi {down}:\nrompi i blocchi incrinati"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "SCHIANTO\nIn aria tocca ↓:\nrompi i blocchi incrinati"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "GROUND POUND\nIn mid-air press {down}:\nsmash the cracked blocks"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "GROUND POUND\nIn mid-air tap ↓:\nsmash the cracked blocks"
+      }
+     ]
+    },
+    {
+     "id": 25,
+     "name": "",
+     "type": "cartello",
+     "x": 3000,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "blade"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "LAMA AL PLASMA\n{attack} per un fendente"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "LAMA AL PLASMA\nTocca per un fendente"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "PLASMA BLADE\n{attack} to slash"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "PLASMA BLADE\nTap to slash"
+      }
+     ]
+    },
+    {
+     "id": 27,
+     "name": "",
+     "type": "cartello",
+     "x": 3300,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "shoot"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "ARMA A DISTANZA\n{shoot} per sparare"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "ARMA A DISTANZA\nTocca per sparare"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "RANGED WEAPON\n{shoot} to shoot"
+      },
+      {
+       "name": "testoTouchEn",
+       "type": "string",
+       "value": "RANGED WEAPON\nTap to shoot"
+      }
+     ]
+    },
+    {
+     "id": 30,
+     "name": "",
+     "type": "cartello",
+     "x": 3600,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "crystal"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "CRISTALLI E CHECKPOINT\nRaccogli i cristalli\ne salva ai checkpoint"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "CRISTALLI E CHECKPOINT\nRaccogli i cristalli\ne salva ai checkpoint"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "CRYSTALS & CHECKPOINTS\nCollect the crystals\nand save at checkpoints"
+      }
+     ]
+    },
+    {
+     "id": 31,
+     "name": "",
+     "type": "cristallo",
+     "x": 3700,
+     "y": 500,
+     "width": 20,
+     "height": 20,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 32,
+     "name": "",
+     "type": "checkpoint",
+     "x": 3760,
+     "y": 500,
+     "width": 28,
+     "height": 60,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 33,
+     "name": "",
+     "type": "cartello",
+     "x": 3920,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "token"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "GETTONI RETROAVIA\nTre per livello, nascosti:\nsbloccano le skin"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "GETTONI RETROAVIA\nTre per livello, nascosti:\nsbloccano le skin"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "RETROAVIA TOKENS\nThree per level, hidden:\nthey unlock skins"
+      }
+     ]
+    },
+    {
+     "id": 35,
+     "name": "",
+     "type": "gettone",
+     "x": 4040,
+     "y": 356,
+     "width": 22,
+     "height": 22,
+     "rotation": 0,
+     "visible": true
+    },
+    {
+     "id": 36,
+     "name": "",
+     "type": "cartello",
+     "x": 4160,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "icona",
+       "type": "string",
+       "propertytype": "icona",
+       "value": "portal"
+      },
+      {
+       "name": "testo",
+       "type": "string",
+       "value": "SEI PRONTO!\nEntra nel portale"
+      },
+      {
+       "name": "testoTouch",
+       "type": "string",
+       "value": "SEI PRONTO!\nEntra nel portale"
+      },
+      {
+       "name": "testoEn",
+       "type": "string",
+       "value": "YOU'RE READY!\nEnter the portal"
+      }
+     ]
+    },
+    {
+     "id": 37,
+     "name": "",
+     "type": "portale",
+     "x": 4230,
+     "y": 490,
+     "width": 40,
+     "height": 70,
+     "rotation": 0,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Nemici e pericoli",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": [
+    {
+     "id": 26,
+     "name": "",
+     "type": "nemico",
+     "x": 3160,
+     "y": 530,
+     "width": 30,
+     "height": 30,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "id": 28,
+     "name": "",
+     "type": "nemico",
+     "x": 3460,
+     "y": 530,
+     "width": 30,
+     "height": 30,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "raggio",
+       "type": "int",
+       "value": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Zone",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0,
+   "objects": []
+  }
+ ]
+}

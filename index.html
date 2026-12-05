@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <!-- user-scalable / maximum-scale were removed: blocking zoom fails WCAG
+       1.4.4, and `touch-action: none` on <body> already stops accidental
+       pinch-zoom during play without taking the control away from people who
+       actually need it. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="color-scheme" content="dark" />
+
+  <title>The Dark Chronicles — RetroAvia</title>
+  <meta name="description" content="Attraversa otto dimensioni digitali corrotte, raccogli i cristalli, sconfiggi l'Entità Suprema e sblocca codici sconto reali per RetroAvia." />
+
+  <!-- ==== Social preview ==================================================
+       IMPORTANTE: sostituisci https://the-dark-chronicles.vercel.app con il
+       dominio definitivo dopo il primo deploy. og:image DEVE essere un URL
+       assoluto: molti scraper (WhatsApp, Telegram, LinkedIn) non risolvono
+       i percorsi relativi e mostrerebbero il link senza anteprima.
+       ===================================================================== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RetroAvia" />
+  <meta property="og:title" content="The Dark Chronicles — gioca e sblocca sconti RetroAvia" />
+  <meta property="og:description" content="Otto dimensioni, un boss finale e due codici sconto veri da sbloccare. Si gioca dal browser, gratis." />
+  <meta property="og:url" content="https://thedarkchronicles.vercel.app/" />
+  <meta property="og:image" content="https://thedarkchronicles.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Dark Chronicles — 8 dimensioni da salvare, sconti veri da sbloccare" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Dark Chronicles — RetroAvia" />
+  <meta name="twitter:description" content="Otto dimensioni, un boss finale e due codici sconto veri da sbloccare." />
+  <meta name="twitter:image" content="https://thedarkchronicles.vercel.app/og-image.png" />
+
+  <!-- ==== Icons / installabilità ======================================== -->
+  <link rel="icon" href="./icon-192.png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Dark Chronicles" />
+
+  <!-- ==== Font =========================================================
+       "RetroAvia Pixel" is the game's own typeface, generated from the same
+       glyphs the game draws (tools/build-font.py) and served from this site:
+       no request to Google Fonts or any other third party.
+       ===================================================================== -->
+  <link rel="preload" href="/fonts/retroavia-pixel.woff" as="font" type="font/woff" crossorigin />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game-canvas" aria-label="Area di gioco" role="img"></canvas>
+    <div id="ui-root"></div>
+    <!-- Only announcements (toasts, checkpoint messages) are live-regioned.
+         The whole UI root used to carry aria-live, which made screen readers
+         re-read every menu and every page of story text on each transition. -->
+    <div id="ui-announcer" aria-live="polite" aria-atomic="true" class="ra-sr-only"></div>
+  </div>
+
+  <!-- Boot splash: removed by main.js as soon as the first frame is painted. -->
+  <div id="boot-splash">
+    <div class="boot-mark"><svg viewBox="0 0 9 9" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 1h5v1h-5zM1 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z"/><path fill="#fff" fill-opacity=".85" d="M2 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1z"/></svg></div>
+    <p class="boot-title">THE DARK CHRONICLES</p>
+    <!-- no words here: the language is only known once the game has loaded -->
+    <div class="boot-bar" aria-hidden="true"><span></span></div>
+  </div>
+
+  <noscript>
+    <div class="ra-noscript">
+      <h1>JavaScript disattivato</h1>
+      <p>The Dark Chronicles è un gioco: per funzionare ha bisogno di JavaScript attivo. Attivalo e ricarica la pagina.</p>
+      <h2 lang="en">JavaScript is turned off</h2>
+      <p lang="en">The Dark Chronicles is a game and needs JavaScript to run. Turn it on and reload the page.</p>
+    </div>
+  </noscript>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

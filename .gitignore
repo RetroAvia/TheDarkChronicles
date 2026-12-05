@@ -1,0 +1,16 @@
+node_modules
+dist
+.vercel
+.preview
+.DS_Store
+*.log
+art-review/
+archivio/
+dist-e2e
+test-results/
+playwright-report/
+lancio/
+
+# secrets pulled from Vercel (vercel env pull) never go to GitHub
+.env
+.env.*

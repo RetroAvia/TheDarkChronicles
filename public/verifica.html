@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="color-scheme" content="dark" />
+  <title>Verifica codici sconto — RetroAvia</title>
+  <style>
+    :root {
+      --bg: #050508; --panel: #10121c; --line: rgba(255,255,255,0.1);
+      --text: #f2f4ff; --dim: rgba(242,244,255,0.62);
+      --ok: #00ff88; --bad: #ff3b5c; --warn: #ffd23f; --accent: #00d4ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% 0%, #0d1224, var(--bg) 70%);
+      color: var(--text); font: 16px/1.5 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+      display: flex; justify-content: center; padding: 32px 16px;
+    }
+    main { width: min(640px, 100%); }
+    h1 { font-size: 1.4rem; letter-spacing: 0.04em; margin: 0 0 4px; }
+    .sub { color: var(--dim); margin: 0 0 24px; font-size: 0.92rem; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 18px; }
+    form { display: flex; gap: 10px; flex-wrap: wrap; }
+    input[type=text] {
+      flex: 1 1 260px; min-width: 0; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line);
+      background: #07080e; color: var(--text); font: 600 1.05rem/1.2 ui-monospace, 'Cascadia Mono', Consolas, monospace;
+      letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    input[type=text]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    button {
+      padding: 12px 18px; border-radius: 12px; border: 1px solid var(--line); background: #1a1f33; color: var(--text);
+      font: 700 0.95rem/1 inherit; cursor: pointer;
+    }
+    button.primary { background: linear-gradient(135deg, #00d4ff, #8b5cf6); color: #05050a; border: 0; }
+    button:disabled { opacity: 0.5; cursor: default; }
+    button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .result { margin-top: 16px; padding: 16px; border-radius: 12px; border: 1px solid var(--line); display: none; }
+    .result.show { display: block; }
+    .result.ok { border-color: var(--ok); background: rgba(0,255,136,0.07); }
+    .result.bad { border-color: var(--bad); background: rgba(255,59,92,0.07); }
+    .result.warn { border-color: var(--warn); background: rgba(255,210,63,0.07); }
+    .result h2 { margin: 0 0 6px; font-size: 1.1rem; }
+    .result p { margin: 4px 0; }
+    .code { font-family: ui-monospace, Consolas, monospace; letter-spacing: 0.05em; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+    .row input[type=text] { font: 400 0.95rem/1.2 inherit; text-transform: none; letter-spacing: 0; padding: 10px 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--dim); font-weight: 600; }
+    .empty { color: var(--dim); font-size: 0.9rem; }
+    .note { color: var(--dim); font-size: 0.82rem; margin: 10px 0 0; }
+    h3 { margin: 0 0 12px; font-size: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Verifica codici sconto</h1>
+    <p class="sub">The Dark Chronicles · RetroAvia — controlla che un codice ricevuto via email sia stato davvero emesso dal gioco.</p>
+
+    <section class="card" aria-labelledby="verify-title">
+      <h3 id="verify-title">Controlla un codice</h3>
+      <form id="verify-form" autocomplete="off">
+        <input id="code" type="text" name="code" placeholder="RETRO5-XXXXXXXX-XXXXXX" aria-label="Codice sconto" spellcheck="false" required />
+        <button class="primary" type="submit" id="verify-btn">Verifica</button>
+      </form>
+      <div id="result" class="result" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="log-title">
+      <h3 id="log-title">Codici già usati</h3>
+      <div id="log"></div>
+      <div class="row">
+        <button type="button" id="export-btn">Esporta CSV</button>
+      </div>
+      <p class="note">Il registro vive solo in questo browser, su questo dispositivo: esportalo ogni tanto come copia di sicurezza. Il server non conserva nessun dato dei clienti.</p>
+    </section>
+  </main>
+  <script src="./verifica.js" defer></script>
+</body>
+</html>

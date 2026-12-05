@@ -1,0 +1,101 @@
+/* ==========================================================================
+   Theme — "retro console" interface for the pixel-art game
+   --------------------------------------------------------------------------
+   Every panel, button and bar is drawn like the game itself: solid colours,
+   a one-"pixel" border (--u) with notched corners, a bevel lit from the top,
+   no blur and no glow. Titles, buttons and numbers use the game's own pixel
+   font; long texts (story, quiz, notes) use the system font, which is the
+   most readable one on each device. Both are local: the page makes no
+   request to Google Fonts or any other font service.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'RetroAvia Pixel';
+  src: url('/fonts/retroavia-pixel.woff') format('woff');
+  font-display: swap;
+}
+
+:root {
+  /* one interface "pixel": borders, notches and bevels are multiples of it */
+  --u: 3px;
+
+  --ink: #0a0812;
+  --bg: #050508;
+  --panel: #0e1024;
+  --panel-2: #161a38;
+  --panel-3: #1f2450;
+  --frame: #2b3163;
+  --frame-lt: #414a8e;
+  --hl: rgba(255, 255, 255, 0.14);   /* bevel light */
+  --sh: rgba(0, 0, 0, 0.45);         /* bevel shadow */
+
+  --text: #f4f1ff;
+  --text-dim: #a9acd0;
+  --good: #7dffb0;
+  --bad: #ff5c6c;
+  --warn: #ff9a5c;
+  --gold: #ffd23f;
+  --info: #8cf4ff;
+  --violet: #c58bff;
+
+  /* kept for older rules and the canvas colours they mirror */
+  --neon-blue: #00c2ef;
+  --neon-purple: #8a58ea;
+  --neon-green: var(--good);
+  --neon-orange: var(--warn);
+  --neon-red: var(--bad);
+  --neon-cyan: var(--info);
+  --neon-pink: #ff7cc0;
+  --neon-yellow: var(--gold);
+  --dark-bg: var(--bg);
+  --text-primary: var(--text);
+  --glass: var(--panel);
+  --glass-border: var(--frame);
+
+  --font-pixel: 'RetroAvia Pixel', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: var(--font-pixel);
+
+  /* the pixel font is exact at multiples of 10px */
+  --fs-xs: 10px;
+  --fs-s: 15px;
+  --fs-m: 20px;
+  --fs-l: 30px;
+  --fs-xl: 40px;
+
+  --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* notched corners: one step, and two steps for large panels */
+  --notch: polygon(
+    var(--u) 0, calc(100% - var(--u)) 0, calc(100% - var(--u)) var(--u), 100% var(--u),
+    100% calc(100% - var(--u)), calc(100% - var(--u)) calc(100% - var(--u)), calc(100% - var(--u)) 100%,
+    var(--u) 100%, var(--u) calc(100% - var(--u)), 0 calc(100% - var(--u)), 0 var(--u), var(--u) var(--u));
+  --notch2: polygon(
+    calc(var(--u) * 2) 0, calc(100% - var(--u) * 2) 0, calc(100% - var(--u) * 2) var(--u),
+    calc(100% - var(--u)) var(--u), calc(100% - var(--u)) calc(var(--u) * 2), 100% calc(var(--u) * 2),
+    100% calc(100% - var(--u) * 2), calc(100% - var(--u)) calc(100% - var(--u) * 2),
+    calc(100% - var(--u)) calc(100% - var(--u)), calc(100% - var(--u) * 2) calc(100% - var(--u)),
+    calc(100% - var(--u) * 2) 100%, calc(var(--u) * 2) 100%, calc(var(--u) * 2) calc(100% - var(--u)),
+    var(--u) calc(100% - var(--u)), var(--u) calc(100% - var(--u) * 2), 0 calc(100% - var(--u) * 2),
+    0 calc(var(--u) * 2), var(--u) calc(var(--u) * 2), var(--u) var(--u), calc(var(--u) * 2) var(--u));
+
+  /* per-dimension accent, swapped at runtime via data-dimension on #app */
+  --dim-primary: #00c2ef;
+  --dim-secondary: #8cf4ff;
+  --dim-deep: #0a5f80;
+}
+
+@media (max-width: 480px), (max-height: 460px) {
+  :root { --u: 2px; }
+}
+
+/* One entry per dimension, the same accents as the art (art/palette.js). */
+#app[data-dimension="0"], #app[data-dimension="1"] { --dim-primary: #00c2ef; --dim-secondary: #8cf4ff; --dim-deep: #0a5f80; }
+#app[data-dimension="2"] { --dim-primary: #00d98a; --dim-secondary: #9dffcf; --dim-deep: #0b6b48; }
+#app[data-dimension="3"] { --dim-primary: #ff6b35; --dim-secondary: #ffc36b; --dim-deep: #a8280f; }
+#app[data-dimension="4"] { --dim-primary: #ffd23f; --dim-secondary: #fff3a8; --dim-deep: #8a6a00; }
+#app[data-dimension="5"] { --dim-primary: #28c8ff; --dim-secondary: #b4f2ff; --dim-deep: #0a5c88; }
+#app[data-dimension="6"] { --dim-primary: #c15cff; --dim-secondary: #f2bcff; --dim-deep: #6a1e9e; }
+#app[data-dimension="7"] { --dim-primary: #ffb838; --dim-secondary: #ffe6a0; --dim-deep: #7a4e0e; }
+#app[data-dimension="8"] { --dim-primary: #ff3b3b; --dim-secondary: #ffa0a0; --dim-deep: #8a0e22; }

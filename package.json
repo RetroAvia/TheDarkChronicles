@@ -1,0 +1,27 @@
+{
+  "name": "retroavia-dark-chronicles",
+  "private": true,
+  "version": "4.2.0",
+  "type": "module",
+  "description": "RetroAvia — The Dark Chronicles: platform game a 8 dimensioni con codici sconto reali.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node tools/build-levels.mjs && vite",
+    "build": "node tools/build-levels.mjs && vite build",
+    "preview": "vite preview",
+    "test": "node tools/build-levels.mjs && node test/run.mjs && node test/regression.mjs && node test/moves.mjs && node test/levels.mjs && node test/progress.mjs && node test/i18n.mjs && node test/leaderboard.mjs && node test/admin.mjs && node test/art.mjs && node test/audio.mjs && node test/viewports.mjs",
+    "art": "node tools/export-art.mjs art-review",
+    "livelli": "node tools/build-levels.mjs",
+    "mappe": "node tools/level-map.mjs art-review",
+    "build:e2e": "node tools/build-levels.mjs && vite build --mode e2e --outDir dist-e2e",
+    "e2e:setup": "npm install --no-save @playwright/test@1.56.1 && npx playwright install --with-deps",
+    "e2e": "playwright test",
+    "e2e:veloce": "playwright test --project=chrome --project=android",
+    "lancio": "node tools/make-social.mjs lancio"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
