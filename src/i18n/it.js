@@ -191,8 +191,8 @@ export default {
   },
   rewards: {
     title: 'I tuoi premi',
-    intro: 'Completando le dimensioni 4 e 8 sblocchi due codici sconto veri per lo store RetroAvia. Ogni codice è personale e vale una volta.',
-    tier: 'Sconto {discount} su ordini sopra {minimum} · dimensione {level}',
+    intro: 'Completando le dimensioni 4 e 8 sblocchi due codici premio della community RetroAvia. Ogni codice è personale e vale una volta.',
+    tier: 'Bonus {discount} oltre {minimum} · dimensione {level}',
     waiting: 'Codice in arrivo',
     lockedCode: 'Completa la dimensione {level}',
     generate: 'Genera ora',

@@ -190,8 +190,8 @@ export default {
   },
   rewards: {
     title: 'Your rewards',
-    intro: 'Completing dimensions 4 and 8 unlocks two real discount codes for the RetroAvia store. Each code is personal and can be used once.',
-    tier: '{discount} off orders over {minimum} · dimension {level}',
+    intro: 'Completing dimensions 4 and 8 unlocks two RetroAvia community reward codes. Each code is personal and can be used once.',
+    tier: '{discount} perk over {minimum} · dimension {level}',
     waiting: 'Code on its way',
     lockedCode: 'Complete dimension {level}',
     generate: 'Generate now',
