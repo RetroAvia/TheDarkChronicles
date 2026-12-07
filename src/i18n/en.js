@@ -463,6 +463,9 @@ export default {
   rotate: {
     title: 'Rotate your device',
     text: 'The Dark Chronicles is played in landscape: you get three times more view and the controls will not cover the scene.',
+    virtualRotate: 'Rotate Screen (Landscape)',
+    inAppHint: 'If rotation is locked inside Instagram or another in-app browser, tap "Rotate Screen" or open in your external browser.',
+    openExternal: 'Open in external browser',
     dismiss: 'Play in portrait anyway'
   },
   feedback: {

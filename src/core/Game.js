@@ -146,11 +146,26 @@ export class Game {
    * a rotate prompt (dismissible — see OrientationOverlay) and gameplay is
    * suspended behind it rather than run blind. */
   _checkOrientation() {
+    const root = document.documentElement;
+    if (root.classList.contains('ra-virtual-landscape') && window.innerWidth > window.innerHeight * 1.05) {
+      root.classList.remove('ra-virtual-landscape');
+      this.renderer._resize();
+      return;
+    }
+
     const shouldBlock = this.touchMode && this.renderer.isPortrait && !this.renderer.allowPortrait;
 
     if (shouldBlock && !this._orientationNode) {
       if (this.state === 'playing') this.pause();
       this._orientationNode = OrientationOverlay({
+        onVirtualLandscape: () => {
+          root.classList.add('ra-virtual-landscape');
+          this.renderer.allowPortrait = false;
+          this.save.setSetting('allowPortrait', false);
+          try { screen.orientation?.lock?.('landscape')?.catch?.(() => {}); } catch { /* ignore */ }
+          this.renderer._resize();
+          this._checkOrientation();
+        },
         onDismiss: () => {
           this.renderer.allowPortrait = true;
           this.save.setSetting('allowPortrait', true);

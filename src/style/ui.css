@@ -890,7 +890,22 @@ html:not(.ra-touch) .ra-mobile-controls { display: none; }
   color: var(--text-dim);
   margin: 0 0 22px;
 }
+.ra-rotate-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+.ra-rotate-virtual { font-size: var(--fs-s); }
+.ra-rotate-external { font-size: var(--fs-xs); text-decoration: none; text-align: center; }
 .ra-rotate-dismiss { font-size: var(--fs-xs); }
+.ra-rotate-hint {
+  margin: 14px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-dim);
+  opacity: 0.85;
+}
 
 @keyframes ra-rotate-hint {
   0%, 18%   { transform: rotate(0deg); }

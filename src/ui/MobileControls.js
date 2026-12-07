@@ -28,6 +28,9 @@ function bindPress(btn, onDown, onUp) {
   btn.addEventListener('pointerup', up);
   btn.addEventListener('pointercancel', up);
   btn.addEventListener('lostpointercapture', up);
+  btn.addEventListener('touchstart', (e) => { e.preventDefault?.(); }, { passive: false });
+  btn.addEventListener('touchend', (e) => { e.preventDefault?.(); }, { passive: false });
+  btn.addEventListener('dblclick', (e) => { e.preventDefault?.(); });
   btn.addEventListener('contextmenu', (e) => e.preventDefault?.());
 }
 

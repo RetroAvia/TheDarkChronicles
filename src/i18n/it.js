@@ -464,6 +464,9 @@ export default {
   rotate: {
     title: 'Ruota il dispositivo',
     text: 'The Dark Chronicles si gioca in orizzontale: avrai tre volte più campo visivo e i comandi non copriranno la scena.',
+    virtualRotate: 'Ruota schermo (Orizzontale)',
+    inAppHint: 'Se sei su Instagram o TikTok con rotazione bloccata, usa "Ruota schermo" oppure i 3 puntini in alto -> Apri nel browser.',
+    openExternal: 'Apri nel browser esterno',
     dismiss: 'Gioca comunque in verticale'
   },
   feedback: {

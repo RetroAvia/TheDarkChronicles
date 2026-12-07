@@ -8,6 +8,27 @@ import { Game } from './core/Game.js';
 import { GameLoop } from './core/GameLoop.js';
 import { t } from './i18n/index.js';
 
+function installAntiZoomGuards() {
+  let lastTouchEnd = 0;
+  document.addEventListener('touchstart', (e) => {
+    if (e.touches.length > 1 && !e.target?.closest?.('input, textarea, select')) {
+      e.preventDefault();
+    }
+  }, { passive: false });
+  document.addEventListener('touchend', (e) => {
+    const now = performance.now();
+    if (now - lastTouchEnd < 320 && !e.target?.closest?.('button, a, input, textarea, select')) {
+      e.preventDefault();
+    }
+    lastTouchEnd = now;
+  }, { passive: false });
+  for (const ev of ['gesturestart', 'gesturechange', 'gestureend', 'dblclick']) {
+    document.addEventListener(ev, (e) => e.preventDefault(), { passive: false });
+  }
+}
+
+installAntiZoomGuards();
+
 // RetroAvia's leaderboard page lives at the game's address + "#admin" (see
 // src/admin/AdminPanel.js); everyone else gets the game.
 if (location.hash === '#admin') {

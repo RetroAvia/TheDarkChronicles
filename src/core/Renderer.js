@@ -76,9 +76,11 @@ export class Renderer {
   _resize() {
     const parent = this.canvas.parentElement;
     const rect = parent.getBoundingClientRect();
+    const w = parent.clientWidth || rect.width;
+    const h = parent.clientHeight || rect.height;
     this.dpr = Math.min(getDevicePixelRatio(), GFX.maxDpr);
-    this.width = Math.max(1, Math.round(rect.width));
-    this.height = Math.max(1, Math.round(rect.height));
+    this.width = Math.max(1, Math.round(w));
+    this.height = Math.max(1, Math.round(h));
     this.canvas.width = Math.round(this.width * this.dpr);
     this.canvas.height = Math.round(this.height * this.dpr);
     this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
